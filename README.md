@@ -83,7 +83,6 @@ A rule-based recommendation engine generates sourcing strategies based on suppli
 ```text
 BA-project/
 │
-├── supplier_data.csv
 ├── preprocessing.py
 ├── scoring.py
 ├── visualization.py
